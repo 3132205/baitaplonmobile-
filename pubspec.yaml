@@ -1,0 +1,38 @@
+name: beauty_app
+description: "Do an mon hoc lap trinh mobile - Beauty Finder"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 1. Quản lý trạng thái
+  provider: ^6.1.1
+
+  # 2. Cơ sở dữ liệu SQLite
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # 3. Lưu trữ cấu hình (Chế độ Sáng/Tối)
+  shared_preferences: ^2.2.2
+
+  # 4. Hỗ trợ định dạng ngày tháng và Icon
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.6
+  sqflite_common_ffi_web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Nếu bạn có dùng ảnh trong assets, hãy bỏ dấu # ở dưới và căn lề như sau:
+  # assets:
+  #   - assets/images/
