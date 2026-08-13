@@ -29,7 +29,22 @@ Dưới đây là video giới thiệu toàn bộ luồng hoạt động của �
 
 ### 3. Quản lý Tài khoản & Cá nhân hóa
 *   **Profile Management:** Cho phép cập nhật thông tin cá nhân, số điện thoại và ngày sinh với Validation chặt chẽ.
+<img width="352" height="566" alt="image" src="https://github.com/user-attachments/assets/1b6eafe4-e54f-4478-b4ce-378719ebfc4c" />
+<img width="370" height="617" alt="image" src="https://github.com/user-attachments/assets/a8a7cb45-5c4d-4636-b102-2ff625dd9cef" />
+<img width="367" height="575" alt="image" src="https://github.com/user-attachments/assets/eba06f99-9c28-404e-9982-c5da917e6445" />
+<img width="435" height="642" alt="image" src="https://github.com/user-attachments/assets/cdbf5e2d-3b7e-42f0-8ff5-1ae93521aca8" />
+
+
 *   **My Bookings:** Theo dõi trạng thái các lịch hẹn (Đã xác nhận, Chờ xác nhận) và xem chi tiết dịch vụ đã đặt.
+*   <img width="367" height="568" alt="image" src="https://github.com/user-attachments/assets/3367981d-d746-41d7-854d-4daacf1a74f2" />
+<img width="388" height="568" alt="image" src="https://github.com/user-attachments/assets/6ea2a6f8-1b04-44d7-8e31-0cd8d2821a46" />
+<img width="367" height="592" alt="image" src="https://github.com/user-attachments/assets/52a27300-f0ac-4e41-9357-223cb7acdd8b" />
+
+
+
+
+
+
 *   **Payment Methods:** Tích hợp giả lập thanh toán qua Apple Pay, Google Pay và thẻ Visa/Mastercard.
 
 ## 🛠 Thách thức kỹ thuật & Giải pháp
